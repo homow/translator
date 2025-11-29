@@ -1,3 +1,0 @@
-https://argos-net.com/v1/translate-en_fa-1_5.argosmodel
-https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip
-https://github.com/tesseract-ocr/tesseract/releases/download/5.5.0/tesseract-ocr-w64-setup-5.5.0.20241111.exe
