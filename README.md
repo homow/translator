@@ -1,7 +1,6 @@
 # Persian AI Translator – Offline Multi-Modal Translation Tool
 
 <div align="center">
-  <img src="assets/icon.png" width="120" alt="Logo"/>
   <h1>Persian AI Translator</h1>
   <p><strong>Translate Text • Images • Speech → Persian (Farsi)</strong> — 100% Offline & Private</p>
 
@@ -113,15 +112,3 @@ pyinstaller --onefile --windowed --icon=assets/icon.ico --add-data "assets;asset
 ```
 
 Executable will be in `dist/main.exe`
-
----
-
-### Screenshots
-
-<div align="center">
-  <img src="assets/screenshot1.jpg" width="48%" alt="Text Translation"/>
-  <img src="assets/screenshot2.jpg" width="48%" alt="Image OCR + Translate"/>
-  <br><br>
-  <img src="assets/screenshot3.jpg" width="48%" alt="Voice Input"/>
-  <img src="assets/screenshot4.jpg" width="48%" alt="Dark Mode"/>
-</div>
