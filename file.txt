@@ -1,0 +1,13 @@
+python3.10.9 add to path
+translate-en_fa-1_5.argosmodel === با همین فرمت
+Tesseract-OCR === فایل نصبی
+argos-translate === کل پوشه زیپ در گیت هاب
+ffmpeg دارای سه فایل در پوشه bin
+
+
+فایل tesseract
+باید نصب بشه 
+و وقتی نصب شد
+ب اسم Tesseract-OCR میاد
+این پوشه رو کپی کنید توی پوشه اصلی پروژه
+و تغییرش بدید ب اسم tesseract

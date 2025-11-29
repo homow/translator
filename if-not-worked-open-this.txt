@@ -1,0 +1,3 @@
+pyinstaller --noconfirm --onedir --hidden-import=vosk --collect-submodules=vosk --add-data "models\\vosk\\en\\model;models\\vosk\\en\\model" --add-data "tools\\ffmpeg\\bin;tools\\ffmpeg\\bin" main.py
+
+دستورات بلید هست
